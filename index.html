@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Les Terres de Sorghane</title>
+<meta name="claude:search" content="Page de présentation et de téléchargement du jeu de cartes Les Terres de Sorghane, gratuit, pour Windows. On y voit des images du jeu, la légende de Sorghane, les étapes d’installation et un gros bouton Télécharger. Fond violet nuit, dragon de glace, bouton rouge. Site de jeu, landing page, deck-building.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Jeu de cartes gratuit pour Windows. Bâtis ton deck, réussis les quêtes et abats les boss.">
+<meta name="theme-color" content="#2b1630">
+<meta property="og:title" content="Les Terres de Sorghane">
+<meta property="og:description" content="Jeu de cartes gratuit pour Windows. Bâtis ton deck, réussis les quêtes et abats les boss.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://orghazul-dev.github.io/les-terres-de-sorghane/">
+<meta property="og:image" content="https://orghazul-dev.github.io/les-terres-de-sorghane/images/apercu.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="images/icone.png">
+<style>
+@font-face{font-family:"Grenze Gotisch";font-weight:600 700;font-display:swap;src:url(polices/titre.woff2) format("woff2")}
+@font-face{font-family:"Alegreya Sans";font-weight:500;font-display:swap;src:url(polices/texte-500.woff2) format("woff2")}
+@font-face{font-family:"Alegreya Sans";font-weight:700;font-display:swap;src:url(polices/texte-700.woff2) format("woff2")}
+:root{--nuit:#2b1630;--nuit2:#43223f;--ivoire:#fdf3df;--feu:#d9452a;--or:#f3bd58;--doux:#dcc6bb}
+*{box-sizing:border-box;min-width:0;margin:0}
+html{scroll-behavior:smooth}
+body{color-scheme:dark;background:var(--nuit);color:var(--ivoire);font:500 19px/1.5 "Alegreya Sans","Segoe UI",sans-serif;overflow-x:clip}
+img{display:block;max-width:100%}
+h1,h2,h3,.bouton b{font-family:"Grenze Gotisch",Georgia,serif;font-weight:700;line-height:1.05;text-wrap:balance}
+h2{font-size:clamp(34px,4.6vw,52px);margin-bottom:14px}h3{font-size:29px}
+section,footer{padding:clamp(48px,6vw,88px) max(5vw,18px)}
+.large{max-width:1240px;margin:auto}.intro{max-width:62ch;color:var(--doux)}
+a:focus-visible{outline:3px solid var(--or);outline-offset:4px}
+#haut{position:relative;min-height:min(92vh,860px);display:flex;align-items:center;background:#16202e url(images/dragon.jpg) 62% 22%/cover}
+#haut::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#1a0b1ff2 0,#1a0b1fd9 26%,#1a0b1f00 58%),linear-gradient(0deg,var(--nuit) 0,#2b163000 22%)}
+#haut .large{position:relative;width:100%}.pave{max-width:440px}
+.pave h1 img{width:min(340px,76vw);height:auto;margin:0 0 18px -8px}.pave p{font-size:22px;line-height:1.4;margin-bottom:24px}
+.bouton{display:inline-block;background:var(--feu);color:#fff;text-decoration:none;text-align:center;border-radius:12px;padding:16px 40px 14px;transition:background .15s}
+.bouton b{display:block;font-size:38px}.bouton span{font-weight:700;font-size:17px}.bouton:hover{background:#c23a21}
+.mobile{display:none;margin-top:14px;font-size:17px}
+.vues{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:32px}
+figure{margin:0}.vues figure:first-child{grid-column:1/-1}.vues img{width:100%;height:auto;border-radius:12px}
+figcaption{color:var(--doux);margin-top:8px}
+.vues a{display:block;border-radius:12px}
+#jeu{background:var(--nuit2)}
+.trois{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px 44px;margin-top:28px}.trois h3{color:var(--or);margin-bottom:6px}
+#legendes{min-height:min(80vh,680px);display:flex;align-items:center;background:linear-gradient(270deg,#1a0b1ff2 0,#1a0b1fd9 30%,#1a0b1f00 62%),url(images/sorghane.jpg) 30% 35%/cover}
+#legendes .large{width:100%}.recit{max-width:470px;margin-left:auto}.recit p{font-size:21px;line-height:1.45;margin-top:14px}
+#installer{background:var(--nuit2)}
+.deux{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:28px 64px;align-items:center}
+ol{padding:0;list-style:none;counter-reset:n}li{counter-increment:n;position:relative;padding:0 0 20px 60px;min-height:62px}
+li::before{content:counter(n);position:absolute;left:0;top:-2px;width:42px;height:42px;border-radius:50%;background:var(--or);color:var(--nuit);font:700 25px/42px "Grenze Gotisch",Georgia,serif;text-align:center}
+li b{color:#fff}.appel{text-align:center}.appel .bouton{margin-bottom:14px}.appel p{color:var(--doux);font-size:17px}
+footer{padding-block:28px;font-size:16px;color:var(--doux)}
+@media(max-width:860px){.trois{grid-template-columns:repeat(2,minmax(0,1fr))}.deux{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){body{font-size:18px}.trois,.vues{grid-template-columns:minmax(0,1fr)}
+#haut{min-height:0;padding-top:52vw;background:#1a0b1f url(images/dragon.jpg) 38% 0/auto 88vw no-repeat}#haut::before{background:linear-gradient(180deg,#1a0b1f00 34vw,#1a0b1f 86vw,var(--nuit) 100%)}
+#legendes{min-height:0;padding-top:58vw;background:linear-gradient(180deg,#1a0b1f00 38vw,#1a0b1f 60vw),#1a0b1f url(images/sorghane.jpg) 30% 0/auto 64vw no-repeat}.recit{max-width:none}
+.pave{margin:auto;text-align:center}.pave h1 img{margin:0 auto 14px;width:64vw}.bouton{width:100%;padding-inline:16px}}
+@media(pointer:coarse) and (max-width:1000px){.mobile{display:block}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.bouton{transition:none}}
+</style>
+</head>
+<body>
+<section id="haut"><div class="large"><div class="pave">
+<h1><img src="images/logo.webp" alt="Les Terres de Sorghane" width="900" height="816"></h1>
+<p>Bâtis ton deck, réussis les quêtes et abats les boss. À la fin, le plus d’honneur gagne.</p>
+<a class="bouton" href="https://github.com/Orghazul-Dev/les-terres-de-sorghane/releases/latest/download/Installer-Les-Terres-de-Sorghane.exe"><b>Télécharger</b><span>Gratuit, pour Windows</span></a>
+<p class="mobile">Le jeu s’installe sur un PC : garde ce lien et ouvre-le depuis ton ordinateur.</p>
+</div></div></section>
+
+<section><div class="large">
+<h2>Le champ de bataille change avec chaque boss</h2>
+<p class="intro">Tu joues sur une table en 3D, vue du haut, contre 2 à 5 adversaires gérés par l’ordinateur. Ces images viennent du jeu.</p>
+<div class="vues">
+<figure><a href="images/partie-trone.jpg" target="_blank"><img src="images/partie-trone.jpg" width="1720" height="880" alt="Une partie dans la salle du trône, face à Sorghane"></a><figcaption>Dans la salle du trône, face à Sorghane</figcaption></figure>
+<figure><a href="images/partie-vallee.jpg" target="_blank"><img src="images/partie-vallee.jpg" width="1720" height="880" loading="lazy" alt="Une partie dans une vallée verte, avec forêt, rivière et village"></a><figcaption>Dans la vallée, une quête à réussir avant les autres</figcaption></figure>
+<figure><a href="images/partie-cartes.jpg" target="_blank"><img src="images/partie-cartes.jpg" width="1720" height="849" loading="lazy" alt="La table vue de près, avec les cartes du marché et les créatures posées"></a><figcaption>Les cartes du marché, vues de près</figcaption></figure>
+</div></div></section>
+
+<section id="jeu"><div class="large">
+<h2>Ton deck naît pendant la partie</h2>
+<p class="intro">Tout le monde commence avec les mêmes 7 cartes. La suite dépend de tes choix.</p>
+<div class="trois">
+<div><h3>Achète tes cartes</h3><p>Paie avec le feu, l’eau, la glace, la nature et la foudre. Environ 400 cartes à acheter sur 4 niveaux, dont 200 différentes : sorts, créatures et ressources.</p></div>
+<div><h3>Vise les mains adverses</h3><p>Ici, pas de points de vie pour les joueurs : chaque dégât fait perdre une carte. Vide une main et tu gagnes de l’honneur.</p></div>
+<div><h3>Vole le dernier coup</h3><p>Tout le monde frappe le boss, mais seul celui qui l’achève marque les points. Attends trop, et il s’enrage.</p></div>
+</div></div></section>
+
+<section id="legendes"><div class="large"><div class="recit">
+<h2>Les légendes se réveillent</h2>
+<p>Autrefois, un chevalier solitaire fit tomber des dieux et prit un trône que personne n’osa lui disputer. Ces terres portent son nom : Sorghane, le Roi sans serment.</p>
+<p>Aujourd’hui, la magie se corrompt et les légendes reviennent. Pour le moment, une dizaine de boss t’attendent. À toi de les découvrir.</p>
+</div></div></section>
+
+<section id="installer"><div class="large deux">
+<div><h2>Installer le jeu</h2><ol>
+<li><b>Télécharge l’installateur</b> et ouvre-le.</li>
+<li><b>Si une fenêtre bleue de Windows s’affiche</b>, clique sur « Informations complémentaires », puis sur « Exécuter quand même ». Windows prévient ainsi quand il ne connaît pas encore un programme.</li>
+<li><b>Laisse le launcher télécharger le jeu</b>, puis clique sur « Jouer ». Il fera aussi les mises à jour.</li>
+<li><b>Première partie ?</b> Clique sur « Apprendre à jouer » : le tutoriel t’explique tout en 19 petites leçons.</li>
+</ol></div>
+<div class="appel"><a class="bouton" href="https://github.com/Orghazul-Dev/les-terres-de-sorghane/releases/latest/download/Installer-Les-Terres-de-Sorghane.exe"><b>Télécharger</b><span>Gratuit, pour Windows</span></a>
+<p>Installateur de 110 Mo environ, puis 50 Mo pour le jeu. Windows 10 ou 11, en 64 bits.</p></div>
+</div></section>
+<footer><div class="large">Les Terres de Sorghane. Avec des sons de 11.ai</div></footer>
+</body></html>
