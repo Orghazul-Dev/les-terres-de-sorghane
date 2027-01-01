@@ -1,0 +1,27 @@
+name: Publier la version Android
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: "Numéro de la version Android, par exemple 1.9"
+        required: true
+        type: string
+permissions:
+  contents: write
+concurrency: publier-version
+jobs:
+  publier:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/checkout@v4
+        with:
+          ref: android
+          path: android
+      - run: bash .github/publier-android.sh
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          VERSION: ${{ inputs.version }}
